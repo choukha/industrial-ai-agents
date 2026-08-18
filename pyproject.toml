@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "ipykernel>=6.29.5",
+    "langchain<1.0.0",
     "matplotlib>=3.10.1",
     "nbformat>=4.2.0",
     "oianalytics>=0.6.7",
